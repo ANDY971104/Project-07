@@ -9,7 +9,7 @@ st.set_page_config(page_title='Venta de Vehículos en EE.UU.', layout='wide')
 car_data = pd.read_csv('vehicles_us.csv')
 
 # --- Encabezado ---
-st.header('🚗 Panel de Análisis — Anuncios de Venta de Vehículos en EE.UU.')
+st.header('Panel de Análisis — Anuncios de Venta de Vehículos en EE.UU.')
 st.write(
     'Explora el conjunto de datos de anuncios de vehículos usados. '
     'Usa los controles a continuación para generar visualizaciones interactivas.'
@@ -24,7 +24,7 @@ col3.metric('Odómetro promedio', f'{car_data["odometer"].mean():,.0f} mi')
 st.divider()
 
 # --- Sección Histograma ---
-st.subheader('📊 Distribución de precios')
+st.subheader('Distribución de precios')
 build_histogram = st.checkbox('Mostrar histograma de precios')
 
 if build_histogram:
@@ -43,7 +43,7 @@ if build_histogram:
 st.divider()
 
 # --- Sección Gráfico de Dispersión ---
-st.subheader('🔵 Relación entre Odómetro y Precio')
+st.subheader('Relación entre Odómetro y Precio')
 build_scatter = st.checkbox('Mostrar gráfico de dispersión')
 
 if build_scatter:
